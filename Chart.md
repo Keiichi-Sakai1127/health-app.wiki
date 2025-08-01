@@ -1,4 +1,4 @@
-Welcome to the health-app wiki!
+```
 const colors = ['#91CC75', '#EE6666'];
 option = {
   color: colors,
@@ -83,3 +83,4 @@ option = {
     }
   ]
 };
+```
