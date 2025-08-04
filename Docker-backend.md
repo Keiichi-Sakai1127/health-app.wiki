@@ -1,3 +1,4 @@
+```
 FROM node:16-bullseye-slim as runtime-stage
 
 WORKDIR /usr/src/app
@@ -32,3 +33,4 @@ RUN npm ci && \
 RUN npm run build
 
 CMD [ "node", "dist/index.js" ]
+```
