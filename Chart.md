@@ -1,6 +1,7 @@
 ```
 const colors = ['#91CC75', '#EE6666'];
 option = {
+  backgroundColor: "#000000",
   color: colors,
   tooltip: {
     trigger: 'axis',
@@ -23,8 +24,9 @@ option = {
       splitLine: {
         show: true
       },
+      boundaryGap: false,
       // prettier-ignore
-      data: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '1', '12']
+      data: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '1月', '12月']
     }
   ],
   yAxis: [
